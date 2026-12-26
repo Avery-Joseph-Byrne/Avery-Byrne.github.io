@@ -594,6 +594,34 @@ ul li  {
  list-style-position:inside
 }
 
+/* Size the bio section to its text; the script sets an inline height */
+.bio.topContainer {
+	height: auto;
+	min-height: 0;
+	padding-bottom: 60px;
+}
+
+.bio .contentContainer {
+	height: auto !important;
+}
+
+/* Phones: stack the bio photo above its heading so neither overflows */
+@media only screen and (max-width: 767px) {
+	/* !important overrides the photo's inline float and offset */
+	.bio .myImage {
+		float: none !important;
+		left: 0 !important;
+		margin: 0 auto;
+	}
+
+	.bio .title2 {
+		left: 0;
+		margin: 24px 0 0;
+		font-size: 2.6em;
+		text-align: center;
+	}
+}
+
 /* Project cards */
 #projects .sixthPage {
 	height: auto;
@@ -641,12 +669,6 @@ ul li  {
 	max-height: 100%;
 	object-fit: contain;
 	mix-blend-mode: multiply;
-}
-
-.project-icon {
-	width: 110px;
-	height: 110px;
-	color: #1c4592;
 }
 
 .project-body {
